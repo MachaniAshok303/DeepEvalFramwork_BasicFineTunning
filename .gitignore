@@ -1,0 +1,18 @@
+# Virtual Environment
+DeepEval/venv/
+venv/
+*.venv/
+
+# Temporary Cloned Repository & Python Caches
+DeepEval/_repo_clone/
+_repo_clone/
+DeepEval/__pycache__/
+__pycache__/
+*.pyc
+
+# Temporary MS Office lock files
+~$*.docx
+
+# OS Cache
+.DS_Store
+Thumbs.db
